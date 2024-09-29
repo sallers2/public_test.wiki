@@ -1,0 +1,168 @@
+Once connected to OSC, one can perform basic operations, such as navigating to different directories, downloading / uploading files, and running jobs on OSC.
+
+The following guide relates to these operations. For more advanced operations, such as installing software, or for alternative ways to interact with OSC instead of using the shell, such as using OSC's On Demand service, please navigate to 'Other/Additional OSC guides'.
+
+
+Shell
+============
+OSC is accessed typically by using a shell. The computers at OSC use 'bash', a type of a shell. Sometimes people may refer to this as a command line. Therefore, to use OSC, one should familiarize themselves with basic bash command syntax. The below steps describe some bash basic commands and terminology. There are some options to avoid using bash in some cases, for instance, some software can be run using OSC's on demand service and can skip using bash. For more information on this, navigate to 'Other/Additional OSC guides'.
+
+OSC provides a quick tutorial for Linux found [here](https://www.osc.edu/content/batch-tutorial). There is also a lengthy [reference manual](http://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html#Bash-Startup-Files) of bash commands and common syntax for shell scripting, as well as a helpful [blog post](https://blog.flowblok.id.au/2013-02/shell-startup-scripts.html) with documentation on modifying your shell environment.
+
+There are also great lessons available through Software and Data Carpentries ([https://carpentries.org/](https://carpentries.org/)) that cover the basics of working with [command](https://datacarpentry.org/shell-genomics/)[ line for genomics](https://datacarpentry.org/shell-genomics/), and the [Unix shell](http://swcarpentry.github.io/shell-novice/) for beginners. It is recommended for new users to go through these tutorials and become familiar with using these resources. There is also a very helpful website [ExplainShell](https://explainshell.com/) that will explain the syntax of a given command. 
+
+Below are some common bash commands to get you started.
+
+<table>
+  <tr>
+    <td>Command</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td><code>pwd</code></td>
+    <td>print working directory (current directory)</td>
+  </tr>
+  <tr>
+    <td><code>ls</td>
+    <td>list directories & files in current directory</td>
+  </tr>
+  <tr>
+    <td><code>cd ..</td>
+    <td>back up one directory</td>
+  </tr>
+  <tr>
+    <td><code>cd</td>
+    <td>back to your user home directory</td>
+  </tr>
+  <tr>
+    <td><code>mkdir dir1</td>
+    <td>makes a directory called dir1</td>
+  </tr>
+  <tr>
+    <td><code>nano test1</td>
+    <td>opens a file called test1 in editor</td>
+  </tr>
+  <tr>
+    <td><code>rm test1</td>
+    <td>removes test1 file from current directory</td>
+  </tr>
+  <tr>
+    <td><code>rmdir dir1</td>
+    <td>removes directory (dir1) only if empty</td>
+  </tr>
+  <tr>
+    <td><code>rm -r dir1</td>
+    <td>removes directory (dir1)  and all contents</td>
+  </tr>
+  <tr>
+    <td><code>mv test1 dir2</td>
+    <td>moves file (test1) into directory (dir2)</td>
+  </tr>
+  <tr>
+    <td><code>cp test1 dir2</code></td>
+    <td>copies file (test1) into directory (dir2)</td>
+  </tr>
+</table>
+
+<br />
+
+
+
+Directories
+============
+
+Navigating through directories is important when using OSC.
+
+There are currently four main directories that you will need to know: 
+
+![directories](https://github.com/umaine-research/OSC_Training/blob/main/images/OSC_directories.png)
+
+
+1. **Home directory:** This directory has a quota of 500GB of storage. This directory is backed up regularly, and not purged. Additionally, home directories are shared across nodes and called by their environmental variable or username:
+
+	```$HOME``` or ```~username```
+
+    
+2. **Project Directory:** This directories quota storage is set for each individual project. 
+
+     ```fs/project/projectID```
+
+
+3. **Scratch Directory**: This directory has no storage quota. This directory is a temporary storage space. Files that have not been accessed in 180 days are subject to purge. Deliberately modifying file access time (using any method, tool, or program) for the purpose of circumventing purge policies are prohibited.
+
+3. **Compute**: This directory has storage quota of 1TB on Owens. This directory is a temporary storage space and purged when a job is complete.
+
+<br />
+
+
+
+File Permissions
+============
+
+Files within your primary directory should be private and not viewable to others unless modified by you, the user. These file permission settings are important to understand and implement when working within project directories with shared folder permissions. There are three different permission actions that can be set with a file and three different types of users: 
+
+
+| Action        | User                |
+| ------------- |:------------------- |
+| Read ( r )    | Owner ( u )         |
+| Write ( w )   | Group member ( g )  |
+| Execute ( x ) | Everyone else ( o ) |
+
+
+
+> NOTE: Each type of user can have one, or all of the permissions listed. Be sure to consider both the file permissions and the directory permissions.
+
+ 
+<br />
+
+If you want to make a file writable, you need to know who should be allowed to write the file. If you want ‘anyone or everyone’, then you can simply assign the ‘ x ‘ permission to all three types of users using the ```chmod``` command, which is the standard command for making changes to permissions of files. First you specify which users you want to modify, then use the plus (+) or minus (-) to add or take away permissions. 
+
+1. For example, if you want a file to be only executable by you, the user, input the command as follows: ```chmod u+x testfile.sh```
+
+2. Similarly, if you want the file to be executable by everyone, you would instead use the following command to give executable permissions to all ‘a’ (owner, group, others): ```chmod a+x testfile.sh```
+
+3. To modify the permissions of a folder and all files within it to allow all group members to read, write, and execute contents, use the following command: ```chmod -R g+rwX testfolder```
+
+    In order to view the file permissions for everything within a particular directory, you can check the current permissions by running the following command: ```ls -ltr```  The prompt will return information regarding permissions, number of files contained within a directory, and group assigned to a given folder as follows:
+
+<br />
+
+![Permissions](https://i.imgur.com/EoP5yIQ.png)
+
+<br />
+
+The ten permission flags are given in the highlighted box above. The first flag is designated with a ‘d’ to indicate a directory or ‘ - ‘ to indicate a file. The remaining nine flags, in groups of three, indicate:
+
+![](https://i.imgur.com/R57oKU2.png)
+
+<br />
+
+All combinations of permissions are as follows:
+
+
+
+| Permission              | rwx |
+| ----------------------- | --- |
+| read, write and execute | rwx |
+| read and write          | rw- |
+| read and execute        | r-x |
+| read only               | r-- |
+| write and execute       | -wx |
+| write only              | -w- |
+| execute only            | --x |
+| none                    | --- |
+
+<br />
+
+Additional things to note regarding directory permissions:
+
+1. Users who have write permission for a directory can delete files in the directory, without having write permission for those files. 
+
+2. Subdirectories can have less restrictive permissions than their parent directories. However, if you change directory permissions recursively ($-R), you are changing the permissions for all files and subdirectories in that directory tree.
+
+3. You can give a user read permission for a file, but the user won’t have access to it without also having permission to traverse the directory tree that contains the file.
+
+<br />
+
+
+
