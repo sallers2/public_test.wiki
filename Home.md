@@ -22,7 +22,7 @@ Please feel free to navigate to the most appropriate section for your reference.
 
 
 
-<p><a href="">Signing up and connecting to OSC</a></p>
+<p><a href="https://github.com/sallers2/public_test/wiki/Connecting-to-OSC">Signing up and connecting to OSC</a></p>
 <p><a href="">OSC HPC Usage Basics</a></p>
 <p><a href="">Additional Guides and Resource</a></p>
 
