@@ -44,6 +44,6 @@ Next Steps
 Once connected to OSC, you can begin to navigate to different directories, upload / download files, and run jobs. For more information on this, move to the next guide; "OSC Basics".
 
 
-<p><a href="">Connecting to OSC</a></p>
+<p><a href="https://github.com/sallers2/public_test/wiki">Home</a></p>
 <p><a href="">OSC HPC Usage Basics</a></p>
 <p><a href="">Additional Guides and Resource</a></p>
