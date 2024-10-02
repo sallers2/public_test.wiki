@@ -1,0 +1,12 @@
+-include adding users to the signing up thing.
+
+--to add to advanced
+-Gettings files onto/off of OSC; OnDemand, CyberDuck, FileZilla
+-OSC help
+-osc partitions
+-increasing storage (but also add a link to the account set up thing that leads here)
+-R Github documentation: Conda Install, slurm submission, package installs
+-RClone - create documentation for endpoints from OSC to Google Drive
+
+--in general
+add links to the corresponding OSC guides for things
