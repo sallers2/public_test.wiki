@@ -32,28 +32,40 @@ enddate -H`
 2021-08-01 2021-09-01`
 
 
-CPU
+
+
+Compute Costs
 ============
 
+(Updated October 2024, prices may change)
+
+CPU Cost is determined by the number of 'cores' used, which is affected by the kind of 'node' that is utilized:
+
+Standard CPU core: **$0.014 per hour**
+Big Memory Node CPU core: **$0.020 per hour**
 
 
-Standard CPU: $0.014 per core/hour
+A full node on Owens is 28 cores, so:
 
-Big Memory Node CPU: $0.02 per core/hour
+One full node on Owens = $0.014 x 28 cores/node on Owens = **$0.39 per node per hour**
 
 
+GPU Cost is added in addition to the above CPU cost and is:
 
-GPU
-============
+**$0.45 per GPU per hour**
+
+Note GPUS are limited:
 Owens Cluster (*Limited to 1 GPU per node)
-
 Pitzer Cluster (*Limited to 2 GPUs per node)
-
 Pitzer Expansion Cluster (*2 or 4 GPUs per node)
 
 
+Storage Costs
+============
 
-*GPU is in addition to what CPU resources are used and are charged at $0.45 per GPU per hour
+**8/TB/month**; can be increased or decreased in 0.5TB increments at any time
+Because the cost is per requested space, not just space utilized, it is recommended to request the minimum required at a given time.
+Includes Protected Data Service (HIPAA)
 
 ## Computing
 To request nodes with a GPU using batch script, add the following attribute: `#SBATCH --gpus-per-node=1`
