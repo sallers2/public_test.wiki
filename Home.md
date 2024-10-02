@@ -1,11 +1,6 @@
 
+
 ARCSIM and OSC
-============
-
-<h2>ARCSIM and OSC</h2>
-
-***
-
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/1fc34244-8ec1-4ba1-91e6-2026bfea30f4" alt="arcsim" width="50%">
