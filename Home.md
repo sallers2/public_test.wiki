@@ -23,7 +23,7 @@ Please feel free to navigate to the most appropriate section for your reference.
 
 
 <p><a href="https://github.com/sallers2/public_test/wiki/Connecting-to-OSC">Signing up and connecting to OSC</a></p>
-<p><a href="https://github.com/sallers2/public_test/wiki/Financials-and-Budget-Tracking-on-OSC">OSC HPC Usage Basics</a></p>
+<p><a href="https://github.com/sallers2/public_test/wiki/Financials-and-Budget-Tracking-on-OSC">Financials and Budget Tracking an OSC account</a></p>
 <p><a href="https://github.com/sallers2/public_test/wiki/OSC-HPC-Usage-Basics">OSC HPC Usage Basics</a></p>
 <p><a href="https://github.com/sallers2/public_test/wiki/Other---Advanced-OSC-guides">Additional Guides and Resource</a></p>
 
