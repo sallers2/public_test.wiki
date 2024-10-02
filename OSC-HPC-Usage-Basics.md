@@ -175,3 +175,10 @@ OSC uses a job manager called SLURM.
 When a user connects to OSC through command line, they are connecting to what is called a 'login' node. Computing jobs are not performed on this node, as it is not designed for processing, and trying to run programs on the head-node directly can sometimes result in account reprimanding. 
 
 Instead, users send a job list through to a 'head' node, and the head node can then direct this job to be processed by nodes designed for processing. The way a user sends a job is through a SLURM script.
+
+
+## Computing
+To request nodes with a GPU using batch script, add the following attribute: `#SBATCH --gpus-per-node=1`
+
+To set a GPU compute mode, add the following to the GPU specification when using the `srun` command: `srun --gpu_cmode=exclusive`
+
