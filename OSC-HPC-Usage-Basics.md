@@ -166,3 +166,12 @@ Additional things to note regarding directory permissions:
 
 
 
+
+Scheduling jobs
+============
+
+OSC uses a job manager called SLURM. 
+
+When a user connects to OSC through command line, they are connecting to what is called a 'login' node. Computing jobs are not performed on this node, as it is not designed for processing, and trying to run programs on the head-node directly can sometimes result in account reprimanding. 
+
+Instead, users send a job list through to a 'head' node, and the head node can then direct this job to be processed by nodes designed for processing. The way a user sends a job is through a SLURM script.
