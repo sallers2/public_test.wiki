@@ -20,6 +20,8 @@ This guide is created in order of the process of setting up and connecting to OS
 
 Please feel free to navigate to the most appropriate section for your reference.
 
+If you are unsure if you would like to select OSC for your usage case, you can navigate to the section on OSC hardware and service costs <a href="#">here</a>.
+
 
 
 <p><a href="https://github.com/sallers2/public_test/wiki/Connecting-to-OSC">Signing up and connecting to OSC</a></p>
