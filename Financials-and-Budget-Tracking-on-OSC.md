@@ -69,8 +69,3 @@ Storage Costs
 Because the cost is per requested space, not just space utilized, it is recommended to request the minimum required at a given time.
 Includes Protected Data Service (HIPAA)
 
-## Computing
-To request nodes with a GPU using batch script, add the following attribute: `#SBATCH --gpus-per-node=1`
-
-To set a GPU compute mode, add the following to the GPU specification when using the `srun` command: `srun --gpu_cmode=exclusive`
-
