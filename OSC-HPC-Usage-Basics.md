@@ -190,8 +190,20 @@ Below the header, one writes the actual job itself, which is just the command li
 
 In-depth documentation of Slurm flags that can be used in OSC can be found <a href="https://www.osc.edu/supercomputing/batch-processing-at-osc/slurm_migration/how_to_prepare_slurm_job_scripts">here</a>. 
 
-## Computing
-To request nodes with a GPU using batch script, add the following attribute: `#SBATCH --gpus-per-node=1`
+However, at minimum, a slurm script must contain:
+#SBATCH --account=PUOMXXXX    <----- your account, which is your project ID, e.g., PUOM(Some numbers here)
+#SBATCH --nodes=4             <----- the amount of nodes you wish to use. For more information on what a 'node' is, look at the hardware specs section.
+#SBATCH --ntasks-per-node=28  <----- the amount of CPUs to use per node; this is limited by the node type
+#SBATCH --time=168:00:00      <----- A run time; after this time, the job will be cancelled and the process will be interrupted.
+#SBATCH --job-name=Job_Name_Here <-- The name you would like for your job label
+
+And should contain:
+#SBATCH --output=output.txt   <----- The name you would like for your terminal output
+#SBATCH --error=error_log.txt <----- The name you would like for an error log output
+
+
+Also note that to use GPU, it must be specified in the Slurm header, bythe following attribute: 
+#SBATCH --gpus-per-node=1     <----- Where the amount of nodes is GPUs requested. Look at pricing and specs section for more info
 
 To set a GPU compute mode, add the following to the GPU specification when using the `srun` command: `srun --gpu_cmode=exclusive`
 
