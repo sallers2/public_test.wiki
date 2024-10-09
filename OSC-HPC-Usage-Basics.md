@@ -210,6 +210,8 @@ To set a GPU compute mode, add the following to the GPU specification when using
 Help Tickets
 ============
 
+One important basic usage of OSC is simply the ability to send requests for help through the OSC ticket system. The OSC staff can help with almost any technical or account question request.
+
 If you need to access support from OSC, you can do so through the following options. OSC staff members are typically available Monday through Friday, 9AM to 5PM Eastern:
 
 1. By email at <oschelp@osc.edu>
