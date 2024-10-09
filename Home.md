@@ -27,5 +27,7 @@ Please feel free to navigate to the most appropriate section for your reference.
 <p><a href="https://github.com/sallers2/public_test/wiki/Other---Advanced-OSC-guides">Additional Guides and Resource</a></p>
 
 
+Additionally, the following links to OSC's own in-depth and comprhensive guide:
+<p><a href="https://www.osc.edu/resources/getting_started">OSC's Getting Started</a></p>
 
 
