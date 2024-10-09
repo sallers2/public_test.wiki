@@ -3,9 +3,10 @@
 --to add to basic usage
 -uploading and downloading
 -some pictures for slurm and an example slurm
+-add how to add accounts to a project if you are a project admin
 
 --to add to advanced
--Gettings files onto/off of OSC; OnDemand, CyberDuck, FileZilla
+-Gettings files onto/off of OSC; OnDemand, CyberDuck, FileZilla <-reference these in basic
 -OSC help
 -osc partitions
 -increasing storage (but also add a link to the account set up thing that leads here)
