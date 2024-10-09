@@ -6,8 +6,6 @@ Installation of software with Conda
 
 Using R with Conda
 
-Adding accounts to a project
-
 Additional Misc. OSC Guides
 
 and a Self-quiz to test OSC usage skills
