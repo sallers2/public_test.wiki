@@ -39,6 +39,9 @@ You will then be prompted to enter your OSC password.
 
 <br />
 
+![ssh_example](https://github.com/user-attachments/assets/cdae999c-6200-4c4e-9f44-5eed4a3b1975)
+
+
 
 Next Steps
 ============
