@@ -42,6 +42,11 @@ You will then be prompted to enter your OSC password.
 ![ssh_example](https://github.com/user-attachments/assets/cdae999c-6200-4c4e-9f44-5eed4a3b1975)
 
 
+Once connected, your terminal will look something like this:
+
+![ssh_exampl2](https://github.com/user-attachments/assets/95a67d1d-0a89-479b-8a7c-42cda2f99de3)
+
+
 
 Next Steps
 ============
