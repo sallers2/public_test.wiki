@@ -1,5 +1,9 @@
 -include adding users to the signing up thing.
 
+--to add to basic usage
+-uploading and downloading
+-some pictures for slurm and an example slurm
+
 --to add to advanced
 -Gettings files onto/off of OSC; OnDemand, CyberDuck, FileZilla
 -OSC help
