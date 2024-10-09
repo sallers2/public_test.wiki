@@ -1,6 +1,4 @@
 
-TEST
-[Link Text](Financials-and-Budget-Tracking-on-OSC#TEST)
 ARCSIM and OSC
 
 <p align="center">
@@ -17,7 +15,7 @@ OSC has its own in-depth guides for all of these as well, which are shared throu
 ARCSIM also provides consultation for general questions for OSC usage for ARCSIM clients. For more information about ARCSIM, visit the <a href="https://umaine.edu/arcsim/">ARCSIM home page</a>, or for clients requesting consultation, visit the <a href="https://umaine.edu/arcsim/arcsim-services-request/">ARCSIM service request page</al>.
 
 
-If you are unsure if you would like to select OSC for your usage case, you can request a free ARCSIM consultation above, or navigate to the section on OSC hardware and service costs <a href="#">here</a>.
+If you are unsure if you would like to select OSC for your usage case, you can request a free ARCSIM consultation above, or navigate to the section on OSC hardware and service costs [here](Financials-and-Budget-Tracking-on-OSC#Hardware-Information).
 
 
 This guide is created in order of the process of setting up and connecting to OSC.
