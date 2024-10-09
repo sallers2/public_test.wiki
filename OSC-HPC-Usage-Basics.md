@@ -172,12 +172,21 @@ Additional things to note regarding directory permissions:
 Scheduling jobs
 ============
 
-OSC uses a job manager called SLURM. 
+OSC uses a job manager called Slurm. 
 
 When a user connects to OSC through command line, they are connecting to what is called a 'login' node. Computing jobs are not performed on this node, as it is not designed for processing, and trying to run programs on the head-node directly can sometimes result in account reprimanding. 
 
-Instead, users send a job list through to a 'head' node, and the head node can then direct this job to be processed by nodes designed for processing. The way a user sends a job is through a SLURM script.
+Instead, users send a job list through to a 'head' node, and the head node can then direct this job to be processed by nodes designed for processing. The way a user sends a job is through a Slurm script.
 
+A Slurm script looks like this:
+
+![slurm](https://github.com/user-attachments/assets/43fcc311-6e64-4ed6-a58a-f1a62ee71943)
+
+A Slurm script will have the extension of '.sh', and will be sent to the head node with the command of: sbatch 'your_slurm_script_here.sh'
+
+Inside the Slurm script, there is first a header which communicates meta information about the job, such as what account is running the job, how many processors to use, the time limit of the job, and so-on. 
+
+Below the header, one writes the actual job itself, which is just the command line commands that the user wants to run.
 
 ## Computing
 To request nodes with a GPU using batch script, add the following attribute: `#SBATCH --gpus-per-node=1`
