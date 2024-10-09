@@ -184,3 +184,15 @@ To request nodes with a GPU using batch script, add the following attribute: `#S
 
 To set a GPU compute mode, add the following to the GPU specification when using the `srun` command: `srun --gpu_cmode=exclusive`
 
+
+
+## More advanced guides
+
+In addition to navigating directories, downloading/uploading, and performing jobs, in the advanced guide section we provide more advanced or specific guides for processes such as:
+
+Adding accounts to a project*
+
+Installation of software with Conda
+Using R with Conda
+Additional Misc. OSC Guides
+and a Self-quiz to test OSC usage skills
