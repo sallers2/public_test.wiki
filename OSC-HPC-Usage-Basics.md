@@ -207,6 +207,20 @@ Also note that to use GPU, it must be specified in the Slurm header, bythe follo
 
 To set a GPU compute mode, add the following to the GPU specification when using the `srun` command: `srun --gpu_cmode=exclusive`
 
+## Help Tickets
+
+
+If you need to access support from OSC, you can do so through the following options. OSC staff members are typically available Monday through Friday, 9AM to 5PM Eastern:
+
+1. By email at <oschelp@osc.edu>
+
+2. During virtual office hours by signing up for a scheduled slot on the [calendar](https://library.osu.edu/researchcommons/ohio-supercomputer-center).
+
+3. By phone at Toll Free: (800)686-6472
+
+4. Creating a [consulting ticket](https://www.osc.edu/contact/client_support_request) by completing the form shown here.
+
+![OSC_help_ticket](https://github.com/user-attachments/assets/0aa1c963-32c2-4e90-bd07-e98e5196c735)
 
 
 ## More advanced guides
