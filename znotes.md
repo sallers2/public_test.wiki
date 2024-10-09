@@ -4,6 +4,7 @@
 -uploading and downloading
 -some pictures for slurm and an example slurm
 -add how to add accounts to a project if you are a project admin
+-what is srun about for g pu
 
 --to add to advanced
 -Gettings files onto/off of OSC; OnDemand, CyberDuck, FileZilla <-reference these in basic
