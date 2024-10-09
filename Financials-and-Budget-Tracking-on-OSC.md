@@ -73,3 +73,10 @@ Pitzer Expansion Cluster (*2 or 4 GPUs per node)
 Because the cost is per requested space, not just space utilized, it is recommended to request the minimum required at a given time.
 Includes Protected Data Service (HIPAA)
 
+## Increasing or Decreasing Storage Capacity  
+  
+-Click on request storage change  
+-Input the total storage space required (i.e., if 1TB and want 2TB, you need to enter 2TB in the box)
+-OSC typically updates this quickly (within 24hrs) 
+
+![storage](https://github.com/user-attachments/assets/5bc4cbf2-cc99-424b-9b96-5fc2fa829fdb)
