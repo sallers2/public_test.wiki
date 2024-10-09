@@ -1,7 +1,7 @@
 Account Setup
 ============
 
-Before connecting to OSC, one must have an account and a project. The following step describes this process. If you already have an OSC account and a project, you can move to the next step. 
+Before connecting to OSC, one must have an account and a project. The following step describes this process. If you already have an OSC account and a project, you can move to the next step, [connecting to OSC](#Connecting-to-OSC). 
 
 If you are unsure if you would like to select OSC for your usage case, you can navigate to the section on OSC hardware and service costs <a href="#">here</a>.
 
@@ -49,3 +49,4 @@ Once connected to OSC, you can begin to navigate to different directories, uploa
 <p><a href="https://github.com/sallers2/public_test/wiki">Home</a></p>
 <p><a href="">OSC HPC Usage Basics</a></p>
 <p><a href="">Additional Guides and Resource</a></p>
+
