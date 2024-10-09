@@ -207,8 +207,8 @@ Also note that to use GPU, it must be specified in the Slurm header, bythe follo
 
 To set a GPU compute mode, add the following to the GPU specification when using the `srun` command: `srun --gpu_cmode=exclusive`
 
-## Help Tickets
-
+Help Tickets
+============
 
 If you need to access support from OSC, you can do so through the following options. OSC staff members are typically available Monday through Friday, 9AM to 5PM Eastern:
 
@@ -223,7 +223,8 @@ If you need to access support from OSC, you can do so through the following opti
 ![OSC_help_ticket](https://github.com/user-attachments/assets/0aa1c963-32c2-4e90-bd07-e98e5196c735)
 
 
-## More advanced guides
+More advanced guides
+============
 
 In addition to navigating directories, downloading/uploading, and performing jobs, in the advanced guide section we provide more <a href="https://github.com/sallers2/public_test/wiki/Other---Advanced-OSC-guides">advanced or specific guides</a> for processes such as:
 
