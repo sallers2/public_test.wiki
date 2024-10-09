@@ -192,9 +192,9 @@ In-depth documentation of Slurm flags that can be used in OSC can be found <a hr
 
 However, at minimum, a slurm script must contain:    
 `#SBATCH --account=PUOMXXXX    <----- your account, which is your project ID, e.g., PUOM(Some numbers here)`  
-`#SBATCH --nodes=4             <----- the amount of nodes you wish to use. For more information on what a 'node' is, look at the hardware specs section.`  
+`#SBATCH --nodes=4             <----- the amount of nodes to use. For more info on nodes, look at the OSC hardware section.`  
 `#SBATCH --ntasks-per-node=28  <----- the amount of CPUs to use per node; this is limited by the node type`  
-`#SBATCH --time=168:00:00      <----- A run time; after this time, the job will be cancelled and the process will be interrupted.`  
+`#SBATCH --time=168:00:00      <----- A run time limit; after this time, the job will be interrupted and cancelled.`  
 `#SBATCH --job-name=Job_Name_Here <-- The name you would like for your job label`  
 
 And should contain:  
