@@ -24,6 +24,17 @@ If you need assistance with HPC account setup, storage allocations, or login acc
 
 Once your user account is attached to the correct project, you should be able to follow the user guide (see below) for the system you are on. 
 
+## Adding Other Users To Your Project
+
+Once your project is set up, you may want to add other users to it. To do so you will need to navigate to your project in the client portal and select the 'Project Users' tab. A window will open up which will allow you to send an invitation to your project to an individual via email. 
+
+Make sure the individual is using a University of Maine email, and allow up to 24 hours for OSC verification.
+
+
+![invite](https://github.com/user-attachments/assets/aa234d3b-cf60-4b27-bc48-d4a1086cd833)
+
+
+
 
 Connecting to OSC
 ============
