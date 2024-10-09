@@ -43,7 +43,7 @@ You will then be prompted to enter your OSC password.
 Next Steps
 ============
 
-Once connected to OSC, you can begin to navigate to different directories, upload / download files, and run jobs. For more information on this, move to the next guide; "OSC Basics".
+Once connected to OSC, you can begin to navigate to different directories, upload and download files, and run jobs. For more information on this, move to the next guide; "OSC Basics".
 
 
 <p><a href="https://github.com/sallers2/public_test/wiki">Home</a></p>
