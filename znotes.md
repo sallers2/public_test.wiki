@@ -4,11 +4,10 @@
 -uploading and downloading
 -some pictures for slurm and an example slurm
 -add how to add accounts to a project if you are a project admin
--what is srun about for g pu
+-what is srun about for gpu
 
 --to add to advanced
 -Gettings files onto/off of OSC; OnDemand, CyberDuck, FileZilla <-reference these in basic
--OSC help
 -osc partitions
 -increasing storage (but also add a link to the account set up thing that leads here)
 -R Github documentation: Conda Install, slurm submission, package installs
