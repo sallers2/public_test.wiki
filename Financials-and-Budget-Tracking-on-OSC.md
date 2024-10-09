@@ -35,7 +35,7 @@ enddate -H`
 
 
 
-Compute Costs
+Hardware Information and Cost
 ============
 
 (Updated October 2024, prices may change)
@@ -43,6 +43,8 @@ Compute Costs
 ## Hardware Information
 
 The hardware specs for the different OSC clusters can be found here: <a href="https://www.osc.edu/services/cluster_computing">https://www.osc.edu/services/cluster_computing </a>
+
+## Compute Costs
 
 CPU Cost is determined by the number of 'cores' used, which is affected by the kind of 'node' that is utilized:
 
@@ -64,10 +66,8 @@ Owens Cluster (*Limited to 1 GPU per node)
 Pitzer Cluster (*Limited to 2 GPUs per node)
 Pitzer Expansion Cluster (*2 or 4 GPUs per node)
 
-## TEST
 
-Storage Costs
-============
+## Storage Costs
 
 **8/TB/month**; can be increased or decreased in 0.5TB increments at any time
 Because the cost is per requested space, not just space utilized, it is recommended to request the minimum required at a given time.
