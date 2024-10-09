@@ -12,10 +12,9 @@ This guide covers many steps, including setting up and managing OSC account, con
 
 OSC has its own in-depth guides for all of these as well, which are shared throughout this guide. The purpose of this guide to OSC is to provide quick and directed documentation, while also pointing to the in-depth OSC documentation for further reading.
 
-ARCSIM also provides consultation for general questions for OSC usage for ARCSIM clients. For more information about ARCSIM, visit the <a href="https://umaine.edu/arcsim/">ARCSIM home page</a>, or for clients requesting consultation, visit the <a href="https://umaine.edu/arcsim/arcsim-services-request/">ARCSIM service request page</al>.
+ARCSIM also provides consultation for general questions for OSC usage for ARCSIM clients. For more information about ARCSIM, visit the <a href="https://umaine.edu/arcsim/">ARCSIM home page</a>, or for clients requesting consultation, visit the <a href="https://umaine.edu/arcsim/arcsim-services-request/">ARCSIM service request page</a>.
 
-
-If you are unsure if you would like to select OSC for your usage case, you can request a free ARCSIM consultation above, or navigate to the section on OSC hardware and service costs [here](Financials-and-Budget-Tracking-on-OSC#Hardware-Information).
+For prospective users, ARCSIM offers free consultations for helping to evaluate if computer centers like OSC are the best fit for your project. You can request a free ARCSIM consultation through a <a href="https://umaine.edu/arcsim/arcsim-services-request/">service request</a>. The general hardware specifications and costs for using OSC can also easily be found [here](Financials-and-Budget-Tracking-on-OSC#Hardware-Information).
 
 
 This guide is created in order of the process of setting up and connecting to OSC.
