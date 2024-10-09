@@ -190,7 +190,7 @@ To set a GPU compute mode, add the following to the GPU specification when using
 
 In addition to navigating directories, downloading/uploading, and performing jobs, in the advanced guide section we provide more advanced or specific guides for processes such as:
 
-Installation of software with Conda
-Using R with Conda
-Additional Misc. OSC Guides
-and a Self-quiz to test OSC usage skills
+<p>Installation of software with Conda</p>
+<p>Using R with Conda</p>
+<p>Additional Misc. OSC Guides</p>
+<p>and a Self-quiz to test OSC usage skills</p>
