@@ -1,4 +1,6 @@
-Once connected to OSC, one can perform basic operations, such as navigating to different directories, downloading / uploading files, and running jobs on OSC.
+Once connected to OSC, from the terminal one can perform basic operations, such as navigating to different directories, downloading or uploading files, and running jobs on OSC.
+
+To do these requires some knowledge of shell commands. Therefore, first, we cover some shell basics. If you are already proficient at shell, you can move the to next step, [important OSC directories](#Directories).
 
 The following guide relates to these operations. For more advanced operations, such as installing software, or for alternative ways to interact with OSC instead of using the shell, such as using OSC's On Demand service, please navigate to 'Other/Additional OSC guides'.
 
@@ -99,7 +101,7 @@ There are currently four main directories that you will need to know:
 File Permissions
 ============
 
-Files within your primary directory should be private and not viewable to others unless modified by you, the user. These file permission settings are important to understand and implement when working within project directories with shared folder permissions. There are three different permission actions that can be set with a file and three different types of users: 
+Files within your primary directory should be private and not viewable to others unless modified by you, the user. These file permission settings are important to understand and implement when working within project directories with shared folder permissions in OSC. There are three different permission actions that can be set with a file and three different types of users: 
 
 
 | Action        | User                |
