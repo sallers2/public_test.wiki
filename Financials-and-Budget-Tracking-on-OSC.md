@@ -2,8 +2,6 @@
 
 <br>
 
-[TEST](#TEST)
-
 
 Overview
 ============
@@ -41,6 +39,8 @@ Compute Costs
 ============
 
 (Updated October 2024, prices may change)
+
+## Hardware Information
 
 The hardware specs for the different OSC clusters can be found here: <a href="https://www.osc.edu/services/cluster_computing">https://www.osc.edu/services/cluster_computing </a>
 
