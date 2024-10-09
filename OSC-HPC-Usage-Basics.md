@@ -188,6 +188,8 @@ Inside the Slurm script, there is first a header which communicates meta informa
 
 Below the header, one writes the actual job itself, which is just the command line commands that the user wants to run.
 
+In-depth documentation of Slurm flags that can be used in OSC can be found <a href="https://www.osc.edu/supercomputing/batch-processing-at-osc/slurm_migration/how_to_prepare_slurm_job_scripts">here</a>. 
+
 ## Computing
 To request nodes with a GPU using batch script, add the following attribute: `#SBATCH --gpus-per-node=1`
 
