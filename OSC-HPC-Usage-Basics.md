@@ -188,7 +188,7 @@ To set a GPU compute mode, add the following to the GPU specification when using
 
 ## More advanced guides
 
-In addition to navigating directories, downloading/uploading, and performing jobs, in the advanced guide section we provide more advanced or specific guides for processes such as:
+In addition to navigating directories, downloading/uploading, and performing jobs, in the advanced guide section we provide more <a href="https://github.com/sallers2/public_test/wiki/Other---Advanced-OSC-guides">advanced or specific guides</a> for processes such as:
 
 <p>Installation of software with Conda</p>
 <p>Using R with Conda</p>
