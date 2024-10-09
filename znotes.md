@@ -10,3 +10,12 @@
 
 --in general
 add links to the corresponding OSC guides for things
+
+
+can make make OSC usage into
+
+OSC basic usage
+
+then i could make financials into
+
+OSC financial tracking and specifications 
