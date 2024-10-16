@@ -10,6 +10,27 @@ Additional Misc. OSC Guides
 
 and a Self-quiz to test OSC usage skills
 
+Available Software and Using Modules
+============
+
+Below we will describe how to install software with Conda. However, OSC already has some software already pre-installed. This list of Installed software can bef ound at the following location:
+<a href="https://www.osc.edu/resources/available_software/software_list">https://www.osc.edu/resources/available_software/software_list</a>
+
+To Access these software, one only has to load the 'module' in question.
+
+First, if one wants to search if a specific software is installed, one can use the command 'module spider <Software>'. Where your desired software name replaces <Software>. If the module exists, one can then load that module by typing:
+
+'module load <Software>'.
+
+At this point, the software can then be used as normal. 
+
+![moduleload](https://github.com/user-attachments/assets/24052b79-64ac-4397-ba8c-e9d0ae5f8a8e)
+
+Note that after finding the desired module, such as bowtie2 here, one can either use 'module load bowtie2' to load the latest version, or use 'module load bowtie/version' to get a specific version. Also note that even though the module successfully loaded, no message displayed. To see if the module correctly loaded, we can simply try to run a known bowtie2 command. For instance, notice below that the 'help' command successfully works, indicating the module was successfully loaded.
+
+![run bowtie](https://github.com/user-attachments/assets/e1b08bea-3a07-478b-bd80-96db1e0decd9)
+
+
 
 Installing Conda and Software with Conda
 ============
