@@ -207,6 +207,19 @@ Also note that to use GPU, it must be specified in the Slurm header, bythe follo
 
 To set a GPU compute mode, add the following to the GPU specification when using the `srun` command: `srun --gpu_cmode=exclusive`
 
+Once you have your slurm script, say its name 'slurm_sript.sh', you can then send the job to the scheduler by using sbatch, pointing to its location. So:
+
+sbatch path/to/slurmm_script.sh
+
+Where, 'path/to/' is replaced by the actual directory path to your script file. After submitting, your job will also be given a job id.
+
+Once the job is submitted, one can check on the progress of the job by typing:
+
+scontrol show job job_id     (replacing job_id) with the jobs id)
+
+squeue -u your_username     (replacing your_username with your username)
+
+
 Help Tickets
 ============
 
