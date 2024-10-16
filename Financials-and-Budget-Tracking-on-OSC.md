@@ -42,7 +42,7 @@ Hardware Information and Cost
 
 ## Hardware Information
 
-The hardware specs for the different OSC clusters can be found here: <a href="https://www.osc.edu/services/cluster_computing">https://www.osc.edu/services/cluster_computing </a>
+The hardware specs for the different OSC clusters can be found here: <a href="https://www.osc.edu/services/cluster_computing">https://www.osc.edu/services/cluster_computing.</a> Owens and Pitzer clusters run using Red Hat Enterprise linux, so it's a good idea to also check that your desired software works on this Linux distribution. 
 
 ## Compute Costs
 
