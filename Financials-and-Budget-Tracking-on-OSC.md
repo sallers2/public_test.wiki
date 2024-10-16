@@ -56,6 +56,10 @@ A full node on Owens is 28 cores, so:
 
 One full node on Owens = $0.014 x 28 cores/node on Owens = **$0.39 per node per hour**
 
+Note:, as per the official OSC documentation: 'If requesting a single node, then a job is charged for only the cores/processors requested. However, when requesting multiple nodes the job is charged for each entire node regardless of the number of cores/processors requested.'
+
+This means, if you reserve 1 node, but specify to only use 1 core on that node, you will only be charged for 1 core per hour. However, if you reserve 2 nodes, for example, on owens, even if you specify to only use 1 cores per node, (2 cores total), you will still be charged for the max amount of cores in those nodes; i.e., be charged for 56 cores per hour. 
+
 
 GPU Cost is added in addition to the above CPU cost and is:
 
