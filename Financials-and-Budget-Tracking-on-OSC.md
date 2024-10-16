@@ -61,7 +61,7 @@ Note:, as per the official OSC documentation: 'If requesting a single node, then
 This means, if you reserve 1 node, but specify to only use 1 core on that node, you will only be charged for 1 core per hour. However, if you reserve 2 nodes, for example, on owens, even if you specify to only use 1 cores per node, (2 cores total), you will still be charged for the max amount of cores in those nodes; i.e., be charged for 56 cores per hour. 
 
 
-GPU Cost is added in addition to the above CPU cost and is:
+## GPU Cost
 
 **$0.45 per GPU per hour**
 
@@ -70,6 +70,25 @@ Owens Cluster (*Limited to 1 GPU per node)
 Pitzer Cluster (*Limited to 2 GPUs per node)
 Pitzer Expansion Cluster (*2 or 4 GPUs per node)
 
+
+Note: this GPU cost per hour is added to the core cost per hour.
+
+## Memory Cost
+
+Each core has a certain amount of memory allocated to it, and is included in core per hour cost. However, allocating additional memory above what is granted by the amount of cores, will result in increased charges proportional to how much cores would normally be required to allocate this amount of additional memory. As per the official documentation:
+
+"Each processor has a default amount of memory paired along with it, which differs by cluster. When requesting a specifc amount of memory that doesn't correlate with the default pairing, the charging uses an algorithm to determine if the effective cores should be used.
+
+The value for effective cores will be used in place of the actual cores used if and only if it is larger than the explicit number of cores requested.
+
+effective cores = memory / memory per core
+e.g.
+
+A job that requests  nodes=1:ppn=3  will still be charged for 3 cores of usage.
+
+However, a job that requests  nodes=1:ppn=1,mem=12GB, where the default memory allocated per core is 4GB, then the job will be charged for 3 cores worth of usage.
+
+effective cores = 12GB / (4GB/core) = 3 core"
 
 ## Storage Costs
 
