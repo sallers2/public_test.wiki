@@ -28,7 +28,7 @@ Once your user account is attached to the correct project, you should be able to
 
 ## Adding Other Users To Your Project
 
-Once your project is set up, you may want to add other users to it. ARCSIM can do this for you by means of a <a href="https://umaine.edu/arcsim/arcsim-services-request/">service request</a>, or, if you are a project admin, you can do this yourself by navigate=ing to your project in the client portal and select the 'Project Users' tab. A window will open up which will allow you to send an invitation to your project to an individual via email. 
+Once your project is set up, you may want to add other users to it. ARCSIM can do this for you by means of a <a href="https://umaine.edu/arcsim/arcsim-services-request/">service request</a>, or, if you are a project admin, you can do this yourself by navigating to your project in the client portal and select the 'Project Users' tab. A window will open up which will allow you to send an invitation to your project to an individual via email. 
 
 Make sure the individual is using a University of Maine email, and allow up to 24 hours for OSC verification.
 
