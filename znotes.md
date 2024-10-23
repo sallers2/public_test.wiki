@@ -1,4 +1,4 @@
--include adding users to the signing up thing.
+-include adding users to the signing up thing. <- signing up users is kind of confusing?
 
 --to add to basic usage
 -uploading and downloading
