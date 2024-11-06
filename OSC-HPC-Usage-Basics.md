@@ -94,6 +94,16 @@ There are currently four main directories that you will need to know:
 
 3. **Compute**: This directory has storage quota of 1TB on Owens. This directory is a temporary storage space and purged when a job is complete.
 
+Within these directories, it is a good idea to further organize your work by creating additional folders/directories for specific workflows. For instance, if you have a workflow containing protein folding, you might create a directory called 'protien_folding' (underscores can be useful to use instead of spaces, since spaces can sometimes introduce headaches when filenames are read in by different software). To create such a folder in your project directory, you would navigate to your project folder (replacing the X's):
+
+`cd /fs/project/PUOMXXXX`
+
+And then use a simple command like mkdir to make your folder.
+
+`mkdir protein_folding`
+
+Once folders are created and populated, one may also want to think about permissions, for sharing or making different folders or files private, as explained below.
+
 <br />
 
 
@@ -172,99 +182,42 @@ Uploading and Downloading files
 
 Users can upload and download files between OSC and other servers or personal computers in various ways. Below is one common way to upload or download files between OSC and a server/computer, once the user is logged into the OSC SSH of a cluster. 
 
-Reminder: When uploading to OSC, remember that directories are important. Your home directory only has a small storage limit, and the scratch directory regularly has all uploaded content 'purged', or, deleted. Generally, you want to upload and store your files in your project directory. To do this you will need to know your project number.
+Reminder: When uploading to OSC, remember that directories are important. Your home directory only has a small storage limit, and the scratch directory regularly has all uploaded content 'purged', or, deleted. Generally, you want to upload and store your files in your project directory, organized by folders. To do this you will need to know your project number.
  
-Once you're logged into OSC via SSH, you might need to upload files to or download files from your project directory. Below, we’ll walk through how to navigate to your project directory, upload files from your local machine to OSC, and download files from OSC to your local machine.
+## Uploading a single file to a personal/lab computer/server
 
-For this example, we will be uploading and downloading to a project directory:
+To upload from a personal computer, you will need the file on your personal computer, and an already existing directory to upload to. For instance, let's say we have created a protein_folding folder, and wish to upload some file from our personal or lab computer, to this OSC directory. Let's say this file is called 'hello.txt'.
 
-First, we need to know the project ID e.g., (PUOM0003). If unsure, this information can be found in your OSC user dashboard or by contacting your project PI.
+To upload such a file from a windows computer, one can use the following command in the command line prompt (command prompt can be accessed using the search feature of Windows). First specify the location on the local computer, here, its in the documents folder of a drive named C:\. Next, specify the location on OSC to upload it to.
 
-Next, use this ID to change directory to the location within the project directory wherein you want to upload or download files. E.g navigating to the parent directory for your project would be;
+`scp C:/Users/User_Name/Documents/test2.txt username@sftp.osc.edu:/users/PUOMXXXX/username/protein_folding/`
 
-`cd /fs/project/PUOMXXXX`
-(Replace XXXX with your actual project number)
+To do so in a mac, the process is similar. Instead of command prompt, use the terminal, which can be accessed from the launchpad. Similarly, if I had some text file in the documents section, the command would look like this: 
 
-You can verify that you’re in the correct directory by typing:
+`scp ~/Documents/test2.txt username@sftp.osc.edu:/users/PUOMXXXX/username/protein_folding/`
 
-`pwd`
-This should return the path of the current directory, e.g., /fs/project/PUOM0003.
+Replacing the X's with your actual project ID, and the username with your actual OSC username. In both cases you will be prompted to input your login password, after which the uploading will be performed.
 
-If you had created a folder in your project directory that you wanted to download or upload to, you would navigate to that folder.
-e.g., 
+## Downloading a single file to a personal/lab computer/server
 
-`cd /fs/project/PUOMXXXX/Fastq_Files/`
+The process for this is similar as above, just the parameters are swapped. On your local computer, you use the SCP command, this time the first parameter will be the desired filed in the OSC directory you want to download, and the second parameter will be the existing directory on your local computer that you wish to download the file to, E.g; to download to some windows directory it might look like:
 
-Once in the right directory, one can upload files by using the 'scp' command. Here, the first parameter is the local file to be uploaded, and the second directory is the directory to upload the file to, prefixed by your username. Note; that one can put the absolute directory here, or, if one is already in the desired directory, one can replace the second parameter with username@osc.edu:./
+`scp username@sftp.osc.edu:/users/PUOMXXXX/username/protein_folding/results.txt C:/Users/User_Name/Documents/`
 
-`scp /path/to/local/file username@osc.edu:/fs/project/PUOMXXXX/destination_folder/`
-Replace /path/to/local/file with the path to the file on your local machine.
-Replace username with your OSC username.
-Replace XXXX with your project number.
-Replace destination_folder with the folder in your project directory where you'd like to place the file.
-Example:
+or to a mac directory, similarly; 
 
-If you want to upload a file called data.csv to your PUOM0003 project folder, the command would be:
+`scp username@sftp.osc.edu:/users/PUOMXXXX/username/protein_folding/results.txt ~/Documents/`
 
-bash
-Copy code
-scp /Users/myusername/Documents/data.csv myusername@osc.edu:/fs/project/PUOM0003/
-2. Upload a Directory
-To upload an entire folder from your local machine to OSC, use the -r option to copy the folder recursively:
+## Multiple Files to upload/download
 
-bash
-Copy code
-scp -r /path/to/local/folder username@osc.edu:/fs/project/PUOMXXXX/destination_folder/
-For example, to upload a folder called experiment_data:
+To upload/download multiple files with SCP, one can either upload or download an entire folder, by including the -r flag and selecting a folder instead of a file; i.e., to download the entire protein_folding folder would be something like:
 
-bash
-Copy code
-scp -r /Users/myusername/Documents/experiment_data myusername@osc.edu:/fs/project/PUOM0003/
-Downloading Files from OSC
-Similarly, to download files from OSC to your local machine, you'll also use the scp command.
+`scp -r username@sftp.osc.edu:/users/PUOMXXXX/username/protein_folding/ ~/Documents/`
 
-1. Download a Single File
-In a terminal on your local machine, use the following format:
+Or one can use wildcard flags (*). for instance, one can download all files which end in .txt by the following:
 
-bash
-Copy code
-scp username@osc.edu:/fs/project/PUOMXXXX/path/to/file /path/to/local/destination/
-Replace username with your OSC username.
-Replace XXXX with your project number.
-Replace /path/to/file with the location of the file you wish to download from OSC.
-Replace /path/to/local/destination with the destination folder on your local machine.
-Example:
+`scp username@sftp.osc.edu:/users/PUOMXXXX/username/protein_folding/*.txt ~/Documents/`
 
-To download a file called results.txt from your project folder to your local Documents directory, use:
-
-bash
-Copy code
-scp myusername@osc.edu:/fs/project/PUOM0003/results.txt /Users/myusername/Documents/
-2. Download a Directory
-To download an entire folder from OSC, use the -r option to copy the folder recursively:
-
-bash
-Copy code
-scp -r username@osc.edu:/fs/project/PUOMXXXX/path/to/folder /path/to/local/destination/
-For example, to download a folder called simulation_results to your local Documents folder:
-
-bash
-Copy code
-scp -r myusername@osc.edu:/fs/project/PUOM0003/simulation_results /Users/myusername/Documents/
-Additional Tips:
-Check Transfer Progress: While uploading or downloading large files, you can monitor the progress in the terminal as it shows the percentage completed, file size, and transfer rate.
-
-Transfer Multiple Files: You can transfer multiple files by listing them with a space between file names, like this:
-
-bash
-Copy code
-scp file1 file2 file3 username@osc.edu:/fs/project/PUOMXXXX/
-Transfer Files with Wildcards: To transfer multiple files that follow a pattern, use wildcards:
-
-bash
-Copy code
-scp *.txt username@osc.edu:/fs/project/PUOMXXXX/
-Now you know how to upload and download files to and from OSC, as well as how to navigate to your project directory. For more in-depth details about file management on OSC, visit the File Management at OSC Documentation.
 
 
 Scheduling jobs
