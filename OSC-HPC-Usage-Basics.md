@@ -94,7 +94,7 @@ There are currently four main directories that you will need to know:
 
 3. **Compute**: This directory has storage quota of 1TB on Owens. This directory is a temporary storage space and purged when a job is complete.
 
-Within these directories, it is a good idea to further organize your work by creating additional folders/directories for specific workflows. For instance, if you have a workflow containing protein folding, you might create a directory called 'protien_folding' (underscores can be useful to use instead of spaces, since spaces can sometimes introduce headaches when filenames are read in by different software). To create such a folder in your project directory, you would navigate to your project folder (replacing the X's):
+Within these directories, it is a good idea to further organize your work by creating additional folders/directories for specific workflows. For instance, if you have a workflow containing protein folding, you might create a directory called 'protein_folding' (underscores can be useful to use instead of spaces, since spaces can sometimes introduce headaches when filenames are read in by different software). To create such a folder in your project directory, you would navigate to your project folder (replacing the X's):
 
 `cd /fs/project/PUOMXXXX`
 
@@ -186,21 +186,21 @@ Reminder: When uploading to OSC, remember that directories are important. Your h
  
 ## Uploading a single file to a personal/lab computer/server
 
-To upload from a personal computer, you will need the file on your personal computer, and an already existing directory to upload to. For instance, let's say we have created a protein_folding folder, and wish to upload some file from our personal or lab computer, to this OSC directory. Let's say this file is called 'hello.txt'.
+To upload from a personal computer, you will need the file on your personal computer, and an already existing directory on OSC to upload to. For instance, let's say we have created a protein_folding folder, and wish to upload some file from our personal or lab computer, to this OSC directory. Let's say this file is called 'hello.txt'.
 
-To upload such a file from a windows computer, one can use the following command in the command line prompt (command prompt can be accessed using the search feature of Windows). First specify the location on the local computer, here, its in the documents folder of a drive named C:\. Next, specify the location on OSC to upload it to.
+To upload such a file from a windows computer, one can use the following command in the command line prompt (command prompt can be accessed using the search feature of Windows). First specify the location on the local computer, here, it's in the documents folder of a drive named 'C:\'. Next, specify the location on OSC to upload it to.
 
-`scp C:/Users/User_Name/Documents/test2.txt username@sftp.osc.edu:/users/PUOMXXXX/username/protein_folding/`
+`scp C:/Users/User_Name/Documents/hello.txt username@sftp.osc.edu:/users/PUOMXXXX/username/protein_folding/`
 
-To do so in a mac, the process is similar. Instead of command prompt, use the terminal, which can be accessed from the launchpad. Similarly, if I had some text file in the documents section, the command would look like this: 
+To do so in a mac, the process is similar. Instead of command prompt, use the terminal, which can be accessed from the launchpad. Similarly, if one had a text file, 'hello.txt', in the documents section to upload, the command would look like this: 
 
-`scp ~/Documents/test2.txt username@sftp.osc.edu:/users/PUOMXXXX/username/protein_folding/`
+`scp ~/Documents/hello.txt username@sftp.osc.edu:/users/PUOMXXXX/username/protein_folding/`
 
 Replacing the X's with your actual project ID, and the username with your actual OSC username. In both cases you will be prompted to input your login password, after which the uploading will be performed.
 
 ## Downloading a single file to a personal/lab computer/server
 
-The process for this is similar as above, just the parameters are swapped. On your local computer, you use the SCP command, this time the first parameter will be the desired filed in the OSC directory you want to download, and the second parameter will be the existing directory on your local computer that you wish to download the file to, E.g; to download to some windows directory it might look like:
+The process for this is similar as above, just the parameters are swapped. On your local computer, you use the SCP command, this time the first parameter will be the desired filed in the OSC directory you want to download, and the second parameter will be the existing directory on your local computer that you wish to download the file to, E.g; to download to some windows directory a file called 'results.txt' it might look like:
 
 `scp username@sftp.osc.edu:/users/PUOMXXXX/username/protein_folding/results.txt C:/Users/User_Name/Documents/`
 
