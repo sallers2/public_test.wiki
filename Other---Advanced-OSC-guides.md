@@ -183,6 +183,28 @@ Downloading and uploading once logged in is fairly straightforward. One just nee
 
 ## Filezilla
 
+Filezilla usage is similar to cyberduck. One will need to navigate to the official website and download and install filezilla, just as with cyberduck.
+
+Once installed, launch FileZilla and go to File > Site Manager to create a new site connection. Click New Site and name it something like “OSC Connection” to make it easily identifiable. Then configure the connection settings, just as with cyberduck.
+
+Protocol: Select SFTP - SSH File Transfer Protocol to ensure a secure connection.
+Host: Type osc.edu (or the specific OSC login node, if provided).
+Port: Enter 22, the standard port for SFTP.
+Logon Type: Set to Interactive for a login prompt at each connection.
+User: Enter your OSC username.
+Save the Connection Settings:
+
+Click OK to save the site in your Site Manager. This will allow you to quickly connect to OSC in the future.
+
+After setting up the connection, uploading and downloading is fairly straight forward. Connect to the newly configured site by using the site manager and clicking connect.
+
+When prompted, enter your OSC password. You may also receive a prompt about an unknown host key; check “Always trust this host” to avoid future prompts.
+
+In FileZilla, the left pane shows your local computer’s files, while the right pane displays OSC directories.
+Use the right pane to navigate to the OSC directory where you want to upload or download files.
+
+Like cyberduck, one can easily drag and drop these files into the appropriate pane to start the download or upload. FileZilla will show the progress of each file transfer in the queue at the bottom of the window. 
+
 ## OSC OnDemand
 
 
