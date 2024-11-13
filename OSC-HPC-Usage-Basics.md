@@ -180,7 +180,7 @@ Additional things to note regarding directory permissions:
 Uploading and Downloading files
 ============
 
-Users can upload and download files between OSC and other servers or personal computers in various ways. Below is one common way to upload or download files between OSC and a server/computer, once the user is logged into the OSC SSH of a cluster. 
+Users can upload and download files between OSC and other servers or personal computers in various ways. Below is one common way to upload or download files between OSC and a server/computer, using the terminal of one's PC and the scp command. Other ways to upload or download include using software such as: cyberduck, filezilla, or OnDemand. Some of these are very user friendly, or include useful tools and more information on them can be found in advanced tutorials section. For now, we will just tackle the most basic way to upload and download files.
 
 Reminder: When uploading to OSC, remember that directories are important. Your home directory only has a small storage limit, and the scratch directory regularly has all uploaded content 'purged', or, deleted. Generally, you want to upload and store your files in your project directory, organized by folders. To do this you will need to know your project number.
  
