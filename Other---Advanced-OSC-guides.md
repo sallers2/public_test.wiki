@@ -156,6 +156,34 @@ Within your bash file, after your #Sbatch commands, call miniconda3 and your con
 ![OSC](https://www.osc.edu/sites/default/themes/contrib/osc/logo.svg)
 
 
+Software for downloading/uploading
+============
+Different software are available to use for downloading and uploading to OSC. These include popular choices like fileduck, or filezilla, or using OSC's OnDemand.
+
+We will briefly cover using these software.
+
+## Fileduck
+
+First, one needs to navigate to the Cyberduck webbpage, and download and install the appropriate version for your operating system (windows or mac) on your local PC or server.
+
+Next, launch Cyberduck and click on Open Connection to add a new connection. Select SFTP (SSH File Transfer Protocol) from the dropdown menu.
+
+Then, configure the connection settings to access your OSC account:
+
+Server: Enter osc.edu (or the specific login node provided by OSC if applicable).
+Port: Use 22, which is standard for SFTP.
+Username: Enter your OSC username.
+Click Connect and enter your OSC password when prompted.
+If you get a prompt about the server’s SSH key, check the option to Always trust for future connections.
+
+For easy access in the future, save this connection as a bookmark by selecting Bookmark > New Bookmark and naming it something memorable like “OSC Connection.”
+
+Downloading and uploading once logged in is fairly straightforward. One just needs to navigate to the OSC directory where you want to upload/download files, such as fs/project/projectID, fs/scratch, or any directory you have access to. One can then drag and drop or select files to upload or download. You will see a progress bar for each file being uploaded at the bottom of the window. When complete, the files will appear in your specified OSC directory.
+
+
+## Filezilla
+
+## OSC OnDemand
 
 
 R and RStudio
