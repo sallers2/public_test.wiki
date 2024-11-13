@@ -207,6 +207,58 @@ Like cyberduck, one can easily drag and drop these files into the appropriate pa
 
 ## OSC OnDemand
 
+Login to OSC OnDemand:
+
+Open your web browser and navigate to OSC OnDemand.
+Enter your OSC username and password to log in. You may need to verify your identity if prompted.
+Navigating the File Browser:
+
+Once logged in, go to the Files dropdown menu in the top navigation bar. You’ll see options for various storage areas:
+Home Directory ($HOME): A secure location with a 500GB quota.
+Project Directory (/fs/project/projectID): Storage allocated to specific projects.
+Scratch Directory (/fs/scratch): Temporary storage without a quota, purged after 180 days of inactivity.
+Select the desired directory to open a file browser for that location.
+Uploading Files
+Choose a Directory:
+
+Navigate to the directory where you want to upload files, such as your project or scratch directory.
+Upload Files:
+
+In the directory view, click the Upload button at the top of the file browser.
+Select files from your computer to upload. You can select multiple files to upload simultaneously.
+Monitor Upload Progress:
+
+A progress bar will appear showing the upload status. Once complete, your files will be available in the chosen OSC directory.
+Downloading Files
+Select Files to Download:
+
+In the file browser, navigate to the directory containing the files you wish to download.
+Select the files or folders you want to download by clicking on them. To download multiple files, you can hold the Ctrl (Windows) or Cmd (Mac) key while selecting.
+Download Selected Files:
+
+With files selected, click the Download button. For multiple files, OSC OnDemand will create a compressed (ZIP) file containing your selections.
+Choose a location on your local machine to save the download.
+Moving and Organizing Files within OSC
+Copying or Moving Files:
+
+In the file browser, select the files or folders you want to move or copy.
+Use the Copy or Move buttons to transfer files to another directory within OSC.
+Choose the destination directory when prompted, and confirm the action. This feature is useful for organizing files by workflow or moving completed data to project storage.
+Creating Directories:
+
+To keep your data organized, you may want to create directories for different stages of your project (e.g., raw_data, analysis_results, etc.).
+Navigate to the desired parent directory and click New Dir at the top of the file browser.
+Enter a name for the new directory and click Create.
+Deleting Files:
+
+Select files or folders you wish to delete, then click Delete.
+Confirm the deletion when prompted. This action is helpful for freeing up storage in directories like Scratch.
+Additional Tips for Using OSC OnDemand for File Management
+Use Home for Persistent Data: The home directory is backed up and isn’t purged, making it ideal for storing scripts, software, or configurations.
+Leverage Project Storage for Long-Term Data: Use your project directory for data that needs to be stored long-term but can be shared across your team.
+Scratch for Temporary Storage: Store large, temporary files here, but remember the 180-day purge policy for unused files.
+Compress Large Files: For large data files, compress them before downloading or uploading to reduce transfer time.
+
 
 R and RStudio
 ============
