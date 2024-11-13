@@ -1,7 +1,7 @@
 xinclude adding users to the signing up thing. <- signing up users is kind of confusing?
 
 --to add to basic usage
--uploading and downloading <- add globus
+-uploading and downloading <- add ondemand, file duck, file zilla
 add make folder
 -some pictures for slurm and an example slurm
 -add how to add accounts to a project if you are a project admin
