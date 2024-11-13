@@ -1,6 +1,4 @@
-add make folder
 -some pictures for slurm and an example slurm
--add how to add accounts to a project if you are a project admin
 -what is srun about for gpu
 
 --to add to advanced
@@ -13,7 +11,8 @@ add make folder
 --in general
 add links to the corresponding OSC guides for things
 
-
+------
+for ordering the tutorials,
 can make make OSC usage into
 
 OSC basic usage
