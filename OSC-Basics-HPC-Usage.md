@@ -292,7 +292,7 @@ Explanation of Flags:
 
 <img width="673" alt="osc2" src="https://github.com/user-attachments/assets/9649c254-966b-474f-b035-b9dc65d7942f" />
 
-Notice one can tell one is in interactive development node because the node the user is on has changed from @login, to @p.....
+Notice one can tell one is in interactive development mode because the node the user is on has changed from @login, to @p.....
 
 
 One can also directly run commands or programs without opening an interactive session. For example:
