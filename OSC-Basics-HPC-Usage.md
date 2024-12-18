@@ -254,7 +254,7 @@ And should contain:
 
 
 Also note that to use GPU, it must be specified in the Slurm header, bythe following attribute:   
-#SBATCH --gpus-per-node=1     <----- Where the amount of nodes is GPUs requested. Look at pricing and specs section for more info  
+`#SBATCH --gpus-per-node=1     <----- Where the amount of nodes is GPUs requested. Look at pricing and specs section for more info`  
 
 To set a GPU compute mode, add the following to the GPU specification when using the `srun` command: `srun --gpu_cmode=exclusive`
 
