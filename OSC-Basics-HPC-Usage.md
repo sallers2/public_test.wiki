@@ -290,7 +290,7 @@ Explanation of Flags:
 --job-name=InteractiveJob: Assigns a name to the job.
 --pty bash: Opens an interactive shell session on the compute node.
 
-<img width="673" alt="osc" src="https://github.com/user-attachments/assets/a2dda844-f307-48fc-a2d2-bca9ca8a5fae" />
+<img width="673" alt="osc2" src="https://github.com/user-attachments/assets/9649c254-966b-474f-b035-b9dc65d7942f" />
 
 Notice one can tell one is in interactive development node because the node the user is on has changed from @login, to @p.....
 
