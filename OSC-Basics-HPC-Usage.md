@@ -298,7 +298,8 @@ Notice one can tell one is in interactive development mode because the node the 
 One can also directly run commands or programs without opening an interactive session. For example:
 
 `srun --account=PUOMXXXX --nodes=1 --ntasks=4 --time=01:00:00 my_program`
-Monitoring Jobs Started with srun
+
+
 After starting a job with srun, you can monitor it using the same commands used for sbatch jobs:
 
 `scontrol show job job_id`
