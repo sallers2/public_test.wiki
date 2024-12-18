@@ -256,8 +256,6 @@ And should contain:
 Also note that to use GPU, it must be specified in the Slurm header, bythe following attribute:   
 `#SBATCH --gpus-per-node=1     <----- Where the amount of nodes is GPUs requested. Look at pricing and specs section for more info`  
 
-To set a GPU compute mode, add the following to the GPU specification when using the `srun` command: `srun --gpu_cmode=exclusive`
-
 Once you have your slurm script, say its name 'slurm_sript.sh', you can then send the job to the scheduler by using sbatch, pointing to its location. So:
 
 sbatch path/to/slurmm_script.sh
@@ -269,6 +267,43 @@ Once the job is submitted, one can check on the progress of the job by typing:
 scontrol show job job_id     (replacing job_id) with the jobs id)
 
 squeue -u your_username     (replacing your_username with your username)
+
+Interactive Dev Mode
+============
+
+OSC also provides an alternative to submitting batch scripts for running jobs called <code>srun</code>. This command is part of the Slurm workload manager and is useful for interactive jobs or for debugging scripts before submitting them via sbatch.
+
+When a user connects to OSC via the command line, they are initially on a 'login' node. As previously mentioned, again, computational jobs should not be executed on the login node directly. As above, jobs can be scheduled to be run using a script. However, they may be times one wants to use a command line interactively, not through a script; for instance, in debugging, testing portions of a script, or installing certain software. In these cases, srun can be used.
+
+An example of an srun request might look like this:
+
+`srun --account=PUOMXXXX --nodes=1 --ntasks=1 --time=02:00:00 --job-name=InteractiveJob --pty bash`
+
+Notice the parameters are similar to when scheduling a script.
+
+Explanation of Flags:
+
+--account=PUOMXXXX: Specifies your project account (replace with your actual project ID).
+--nodes=1: Requests one compute node.
+--ntasks=1: Specifies one task (essentially one CPU core in this case).
+--time=02:00:00: Sets a time limit for the session (2 hours in this example).
+--job-name=InteractiveJob: Assigns a name to the job.
+--pty bash: Opens an interactive shell session on the compute node.
+
+<img width="673" alt="osc" src="https://github.com/user-attachments/assets/a2dda844-f307-48fc-a2d2-bca9ca8a5fae" />
+
+Notice one can tell one is in interactive development node because the node the user is on has changed from @login, to @p.....
+
+
+One can also directly run commands or programs without opening an interactive session. For example:
+
+`srun --account=PUOMXXXX --nodes=1 --ntasks=4 --time=01:00:00 my_program`
+Monitoring Jobs Started with srun
+After starting a job with srun, you can monitor it using the same commands used for sbatch jobs:
+
+`scontrol show job job_id`
+`squeue -u your_username`
+
 
 
 Help Tickets
